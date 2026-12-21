@@ -184,9 +184,13 @@ Business email source provenance is evaluated separately from email deliverabili
 - Greater visibility into qualification decisions.
 - Human oversight for uncertain results.
 
-## 🎬 Video Demonstration
+## 🎥 Video Demonstration
 
-A recorded demonstration of the system will be added following functional testing.
+Watch the complete automation, from requesting a lead generation campaign through a custom-built AI assistant to receiving a structured Excel report.
+
+[![Watch the Video Demonstration](https://img.youtube.com/vi/tKVxJWyE1ZI/maxresdefault.jpg)](https://youtu.be/tKVxJWyE1ZI)
+
+*Click the thumbnail to watch the demonstration.*
 
 ## 🧪 Testing & Validation
 
