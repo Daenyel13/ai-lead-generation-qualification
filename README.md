@@ -194,9 +194,21 @@ Watch the complete automation, from requesting a lead generation campaign throug
 
 ## 🧪 Testing & Validation
 
-Functional test results and campaign execution examples will be documented following validation.
+The workflow was tested using a real lead generation campaign targeting digital marketing agencies in New York, USA.
 
-The system is designed to support successful campaigns, partially fulfilled campaigns, campaigns without qualified leads, and campaigns requiring manual review.
+| Metric | Observed Result |
+|---|---|
+| Execution status | Successful |
+| Businesses researched | 27 |
+| Requested qualified leads | 10 |
+| Qualified leads | 5 |
+| Requires further research | 20 |
+| Validation failures | 5 |
+| Excluded businesses | 5 |
+| Excel report generation | Successful |
+| Automatic outreach | Disabled |
+
+*Some result categories overlap. Uncertain prospects are retained for human review rather than automatically qualified.*
 
 ## 📋 Project Status
 
